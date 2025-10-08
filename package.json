@@ -1,0 +1,33 @@
+{
+	"name": "uppercut",
+	"version": "0.0.1",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"build": "robox build",
+		"deploy": "robox deploy",
+		"dev": "robox dev",
+		"doctor": "sage doctor",
+		"invite": "robox invite",
+		"lint": "pnpm lint:eslint && pnpm lint:style",
+		"lint:eslint": "eslint -c config/eslint.ts .",
+		"lint:style": "prettier --write .",
+		"start": "robox start",
+		"upgrade": "sage upgrade"
+	},
+	"dependencies": {
+		"discord.js": "^14.22.1",
+		"extensionless": "^1.9.9",
+		"robo.js": "^0.10.31"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.37.0",
+		"@swc/core": "^1.13.5",
+		"@types/node": "^24.7.0",
+		"eslint": "^9.37.0",
+		"globals": "^16.4.0",
+		"prettier": "^3.6.2",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.46.0"
+	}
+}
