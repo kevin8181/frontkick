@@ -34,6 +34,6 @@
 		"noImplicitOverride": true /* Ensure overriding members in derived classes are marked with an override modifier. */,
 		"noPropertyAccessFromIndexSignature": true /* Enforces using indexed accessors for keys declared using an indexed type. */
 	},
-	"include": ["**/*.ts"],
+	"include": ["**/*.ts", "eslint.config.js"],
 	"exclude": ["node_modules"]
 }

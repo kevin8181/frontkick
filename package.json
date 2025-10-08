@@ -9,9 +9,8 @@
 		"dev": "robox dev",
 		"doctor": "sage doctor",
 		"invite": "robox invite",
-		"lint": "pnpm lint:eslint && pnpm lint:style",
-		"lint:eslint": "eslint -c config/eslint.ts .",
-		"lint:style": "prettier --write .",
+		"lint": "eslint .",
+		"format": "prettier --write .",
 		"start": "robox start",
 		"upgrade": "sage upgrade"
 	},
