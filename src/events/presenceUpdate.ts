@@ -1,4 +1,5 @@
 import { ChannelType, Presence } from 'discord.js';
+import { env } from '@/env';
 
 export default async (
 	oldPresence: Presence | undefined,
@@ -7,10 +8,10 @@ export default async (
 	// this is only here to make oldPresence not be an unused local
 	oldPresence ??= newPresence;
 
-	if (newPresence.userId !== process.env.SIDEKICK_USER_ID) return;
+	if (newPresence.userId !== env.USER_ID_SIDEKICK) return;
 
 	const channel = await newPresence.client.channels.fetch(
-		process.env.CHANNEL_ID_UPTIME,
+		env.CHANNEL_ID_UPTIME,
 	);
 
 	if (!channel || channel.type !== ChannelType.GuildAnnouncement) return;
